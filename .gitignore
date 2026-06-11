@@ -1,0 +1,32 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Audio assets (large, regenerate via scripts)
+app/*.wav
+app/*.m4a
+app/clips/
+app/voices/*.wav
+
+# External model weights (large, optional)
+GPT_weights_v2/
+SoVITS_weights_v2/
+*.pth
+*.ckpt
+
+# External tool / fork clone
+mlx-audio-fork/
+
+# IDE / OS junk
+.vscode/
+.DS_Store
+
+# Subtitle backups with spaces
+* copy.ass

@@ -1,0 +1,27 @@
+[project]
+name = "fishaudio-s2-pro"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "dashscope>=1.25.21",
+    "fastapi>=0.136.3",
+    "librosa>=0.11.0",
+    "mlx-audio>=0.4.4",
+    "mlx-speech>=0.4.0",
+    "mlx-whisper>=0.4.3",
+    "onnxruntime>=1.26.0",
+    "pydub>=0.25.1",
+    "python-multipart>=0.0.32",
+    "silero-vad>=6.2.1",
+    "uvicorn[standard]>=0.49.0",
+]
+
+[tool.uv.workspace]
+members = [
+    "mlx-audio-fork",
+]
+
+[tool.uv.sources]
+mlx-audio = { workspace = true }
