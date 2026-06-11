@@ -9,11 +9,11 @@ wheels/
 # Virtual environments
 .venv
 
-# Audio assets (large, regenerate via scripts)
-app/*.wav
-app/*.m4a
-app/clips/
-app/voices/*.wav
+# Audio assets (committed to repo)
+# app/*.wav
+# app/*.m4a
+# app/clips/
+# app/voices/*.wav
 
 # External model weights (large, optional)
 GPT_weights_v2/
